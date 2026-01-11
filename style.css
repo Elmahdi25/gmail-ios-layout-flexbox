@@ -1,0 +1,64 @@
+ * {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+        }
+
+        .container-3 {
+            margin-left: 15px;
+            margin-top: 10px;
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .all-inboxes {
+            color: grey;
+            padding: 20px 10px;
+        }
+
+        .company-info-block {
+            display: flex;
+            flex-direction: row;
+            padding-left: 10px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .company-name-time {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            width: 400px;
+        }
+
+        .company-profile-img {
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            object-position: top;
+            border-radius: 35px;
+        }
+
+        .image-block {
+            margin-right: 10px;
+        }
+
+        .company-name,
+        .offer-title {
+            font-size: larger;
+            font-weight: bold;
+        }
+
+        .company-time {
+            color: gray;
+        }
+
+        .offer-title {
+            margin-bottom: 5px;
+        }
+
+        .message {
+            color: gray;
+            margin-bottom: 5px;
+        }
